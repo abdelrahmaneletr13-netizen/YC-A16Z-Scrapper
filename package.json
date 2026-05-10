@@ -1,0 +1,27 @@
+{
+  "name": "startup-directory-scraper",
+  "version": "1.0.0",
+  "description": "Startup directory scraper and cold email tool",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "scraper",
+    "startups",
+    "cold-email"
+  ],
+  "license": "UNLICENSED",
+  "dependencies": {
+    "axios": "^1.7.9",
+    "better-sqlite3": "^11.7.0",
+    "dotenv": "^16.4.7",
+    "nodemailer": "^6.9.16",
+    "p-limit": "^6.2.0",
+    "playwright": "^1.49.1"
+  }
+}
